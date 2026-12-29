@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">ShiftPay</string>
+
+    <!-- Navigation & Header -->
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_open_history">Open monthly history</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_expand_settings">Expand salary settings</string>
+    <string name="cd_collapse_settings">Collapse salary settings</string>
+    <string name="action_history">History</string>
+    <string name="action_open_in_tracker">Edit in Tracker</string>
+    <string name="action_today">Today</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Month Settings</string>
+    <string name="settings_not_set">Tap to set salary &amp; rates</string>
+    <string name="settings_saved_hint">Saved for this month only</string>
+    <string name="label_monthly_salary">Monthly Salary (Tk)</string>
+    <string name="label_overtime_rate">Overtime Rate / hr (Tk)</string>
+    <string name="label_absent_deduction">Absent Deduction / day (Tk)</string>
+    <string name="label_weekly_holiday">Weekly Holiday</string>
+    <string name="placeholder_empty">Empty</string>
+    <string name="placeholder_zero">0</string>
+    <string name="label_tk_short">Tk</string>
+
+    <!-- Weekly Shift Selector -->
+    <string name="label_shift">Shift</string>
+    <string name="shift_none">Unset</string>
+    <string name="shift_day">Day</string>
+    <string name="shift_night">Night</string>
+    <string name="badge_holiday">OFF</string>
+    <string name="badge_today">TODAY</string>
+    <string name="label_week_range">Week %1$d · %2$s – %3$s</string>
+
+    <!-- Daily Entry Row -->
+    <string name="cd_attendance_checkbox">Mark %1$s as present</string>
+    <string name="label_ot_hours">OT hrs</string>
+    <string name="placeholder_ot">0</string>
+    <string name="placeholder_note">Note</string>
+    <string name="status_absent">Absent</string>
+
+    <!-- Summary Bar -->
+    <string name="summary_present">Present</string>
+    <string name="summary_absent">Absent</string>
+    <string name="summary_ot_hours">OT Hrs</string>
+    <string name="summary_ot_pay">OT Pay</string>
+    <string name="summary_total_salary">Total Salary</string>
+    <string name="summary_deduction">Deduction</string>
+    <string name="summary_base_salary">Base Salary</string>
+
+    <!-- History & Detail -->
+    <string name="history_title">Monthly History</string>
+    <string name="history_subtitle">Saved snapshots preserve each month’s own rates</string>
+    <string name="history_empty_title">No saved months yet</string>
+    <string name="history_empty_body">Mark attendance, add overtime, or enter salary settings for any month and it will appear here automatically.</string>
+    <string name="detail_rates_title">Rates Used</string>
+    <string name="detail_daily_breakdown">Recorded Entries</string>
+    <string name="detail_no_entries">No daily entries recorded for this month yet.</string>
+    <string name="detail_weeks_title">Weekly Shifts</string>
+    <string name="detail_absent_days_list">Absent Days (%1$d)</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ShiftPay",
+  "description": "Minimalist offline attendance, overtime, and salary tracker with Friday–Thursday weekly shifts and monthly history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

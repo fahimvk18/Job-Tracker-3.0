@@ -1,0 +1,82 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Ledger Palette (Alabaster-sage paper + Deep Emerald Teal + Warm Amber OT + Muted Crimson Absent)
+val EmeraldPrimaryLight = Color(0xFF0F6E56)
+val OnEmeraldPrimaryLight = Color(0xFFFFFFFF)
+val EmeraldContainerLight = Color(0xFFD3F0E6)
+val OnEmeraldContainerLight = Color(0xFF05382B)
+
+val SlateSecondaryLight = Color(0xFF476259)
+val OnSlateSecondaryLight = Color(0xFFFFFFFF)
+val SlateContainerLight = Color(0xFFE3ECE8)
+val OnSlateContainerLight = Color(0xFF172C25)
+
+val AmberTertiaryLight = Color(0xFFB3660E)
+val OnAmberTertiaryLight = Color(0xFFFFFFFF)
+val AmberContainerLight = Color(0xFFFDEED6)
+val OnAmberContainerLight = Color(0xFF3E2100)
+
+val CrimsonErrorLight = Color(0xFFBA1A1A)
+val OnCrimsonErrorLight = Color(0xFFFFFFFF)
+val CrimsonContainerLight = Color(0xFFFFDAD6)
+val OnCrimsonContainerLight = Color(0xFF410002)
+
+val PaperBackgroundLight = Color(0xFFF5F7F6)
+val CardSurfaceLight = Color(0xFFFFFFFF)
+val SurfaceVariantLight = Color(0xFFEBF0ED)
+val OnSurfaceLight = Color(0xFF131C19)
+val OnSurfaceVariantLight = Color(0xFF4C5B56)
+val OutlineLight = Color(0xFFC5D0CC)
+val OutlineVariantLight = Color(0xFFDCE3E0)
+
+// Dark Ledger Palette (Obsidian forest-slate + Luminous Mint + Warm Gold + Soft Coral)
+val EmeraldPrimaryDark = Color(0xFF5ED3B0)
+val OnEmeraldPrimaryDark = Color(0xFF003829)
+val EmeraldContainerDark = Color(0xFF0C4F3D)
+val OnEmeraldContainerDark = Color(0xFFC5F3E2)
+
+val SlateSecondaryDark = Color(0xFFA7BEB5)
+val OnSlateSecondaryDark = Color(0xFF162D26)
+val SlateContainerDark = Color(0xFF283732)
+val OnSlateContainerDark = Color(0xFFD4E5DE)
+
+val AmberTertiaryDark = Color(0xFFF2B665)
+val OnAmberTertiaryDark = Color(0xFF432600)
+val AmberContainerDark = Color(0xFF523309)
+val OnAmberContainerDark = Color(0xFFFFDEB4)
+
+val CrimsonErrorDark = Color(0xFFFFB4AB)
+val OnCrimsonErrorDark = Color(0xFF690005)
+val CrimsonContainerDark = Color(0xFF7D1B1B)
+val OnCrimsonContainerDark = Color(0xFFFFDAD6)
+
+val ObsidianBackgroundDark = Color(0xFF0E1412)
+val CardSurfaceDark = Color(0xFF17201C)
+val SurfaceVariantDark = Color(0xFF202B26)
+val OnSurfaceDark = Color(0xFFE3EBE7)
+val OnSurfaceVariantDark = Color(0xFF9FB0A9)
+val OutlineDark = Color(0xFF3A4943)
+val OutlineVariantDark = Color(0xFF293530)
+
+// Semantic Extras (Shift Badges, Holiday Rows, Summary Surface)
+val DayShiftBgLight = Color(0xFFFEF3C7)
+val DayShiftFgLight = Color(0xFF92400E)
+val NightShiftBgLight = Color(0xFFE0E7FF)
+val NightShiftFgLight = Color(0xFF3730A3)
+val HolidayRowBgLight = Color(0xFFECEFED)
+val AbsentRowAccentLight = Color(0xFFFEECEB)
+val SummaryBarBgLight = Color(0xFF0D4E3D)
+val SummaryBarFgLight = Color(0xFFFFFFFF)
+val SummaryBarMutedLight = Color(0xFFB5DDD0)
+
+val DayShiftBgDark = Color(0xFF3D2E0A)
+val DayShiftFgDark = Color(0xFFFCD34D)
+val NightShiftBgDark = Color(0xFF1E2448)
+val NightShiftFgDark = Color(0xFFA5B4FC)
+val HolidayRowBgDark = Color(0xFF141B18)
+val AbsentRowAccentDark = Color(0xFF2B1818)
+val SummaryBarBgDark = Color(0xFF102A22)
+val SummaryBarFgDark = Color(0xFFEAF7F2)
+val SummaryBarMutedDark = Color(0xFF8FCBB7)
